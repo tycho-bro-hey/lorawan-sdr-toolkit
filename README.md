@@ -26,7 +26,7 @@ the preamble up-chirps, sync chirps, and payload symbols are clearly visible.*
 
 ---
 
-## ⚠️ Authorization and legal notice
+## Authorization and legal notice
 
 These tools can **receive, decode, and transmit** radio signals. Transmitting,
 and in many jurisdictions even decoding traffic that is not yours, is regulated.
