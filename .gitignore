@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IQ captures (large binary) and their auto-generated plots
+captures/
+*.sc16
+*.fc32
+*.iq
+*.cfile
+*.sc16.png
+*.fc32.png
+*.chirps_spectrogram.png
+*.chirps_instfreq.png
+
+# OS cruft
+.DS_Store
+Thumbs.db

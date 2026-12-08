@@ -1,0 +1,12 @@
+# Pure-Python dependencies (pip-installable).
+#
+# NOTE: the capture/transmit/decode scripts also require GNU Radio, the UHD
+# driver for the USRP, and the gr-lora_sdr out-of-tree module. Those are NOT
+# pip packages -- install them from your OS package manager / source. See the
+# README "Requirements" section.
+
+numpy
+scipy
+matplotlib
+cryptography   # lora_decrypt.py (AES-128)
+pyserial       # device/mote-control.py (RN2903 serial)
